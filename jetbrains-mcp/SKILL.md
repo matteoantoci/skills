@@ -1,13 +1,13 @@
 ---
 name: jetbrains-mcp
 description: >
-  Comprehensive guidance for JetBrains MCP server integration. Use when working
-  with a JetBrains IDE (IntelliJ IDEA, WebStorm, PyCharm, GoLand, etc.) open on
-  a project. Covers all 21 MCP tools with best practices and workflow patterns.
-  Triggers: (1) jetbrains_* tools are available in the environment, (2) need IDE
-  code intelligence like symbol info or refactoring, (3) running inspections or
-  fixing code problems, (4) executing run configurations or tests, (5) need
-  project-aware file operations with IDE formatting.
+  CRITICAL: You MUST load this skill BEFORE using ANY jetbrains_* MCP tools.
+  When jetbrains_* tools are available in your environment, loading this skill
+  is REQUIRED to use them correctly. Triggers: (1) jetbrains_* tools detected
+  in available tools, (2) user is working in a JetBrains IDE (IntelliJ, WebStorm,
+  PyCharm, GoLand), (3) need symbol refactoring, IDE inspections, or run configs.
+  Without this skill, you will miss critical IDE capabilities and use suboptimal
+  patterns that break refactoring safety.
 ---
 
 # JetBrains MCP Server Integration
